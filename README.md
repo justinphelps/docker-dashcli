@@ -6,8 +6,11 @@ Jumps through some hoops to make thie X86_64 binary work on Mac M/arm64
 
 # Purpose
 
-This repository containerises the Ubuntu packaged DASH client from AMD, so you can easily use DASH without running Ubuntu or cluttering your system with the DASH dependencies.
-Updates the Dockerfile and Makefile to work correctly on ARM64 Macs by explicitly building for linux/amd64 platform. The dashcli .deb package's preinst and postinst scripts containinteractive prompts and Mono runtime compilation that fail under QEMU emulation, so I removed during installation. Also adds BuildKit cache mounts to speed up rebuilds by caching apt packages.
+This repository containerises the Ubuntu packaged DASH client from AMD, so you use DASH without running Ubuntu or cluttering your system with the DASH dependencies.
+
+Updates the Dockerfile and Makefile to work correctly on ARM64 Macs by explicitly building for linux/amd64 platform. 
+
+The dashcli .deb package's preinst and postinst scripts containinteractive prompts and Mono runtime compilation that fail under QEMU emulation, so I removed during installation. Also adds BuildKit cache mounts to speed up rebuilds by caching apt packages.
 
 - Upgrade to dashcli version 7.0.0.2497 from 4.5.0.1621
 - Add explicit platform targeting (linux/amd64) for cross-platform builds
