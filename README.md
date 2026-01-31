@@ -18,12 +18,24 @@ The dashcli .deb package's preinst and postinst scripts containinteractive promp
 - Enable Docker BuildKit with apt package caching for faster rebuilds (after many failures)s
 
 # Building
+requiers docker-buildx.
 
 Running `make` will download the `dashcli` deb package from AMD, and install it in an Ubuntu 24.04 container.
+
+```
+$ git clone https://github.com/justinphelps/docker-dashcli.git
+$ cd docker-dashcli/
+$ make
+$ docker run -it --rm dashcli:latest
+```
+
 
 # Usage
 
 ```
+$ git clone https://github.com/justinphelps/docker-dashcli.git
+$ cd docker-dashcli/
+
 $ docker run -it --rm dashcli:latest
 ```
 
